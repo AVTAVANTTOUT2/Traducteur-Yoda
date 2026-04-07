@@ -1,0 +1,14 @@
+/Users/elias/csharp/traducteurYODA/bin/Debug/net10.0/traducteurYODA
+/Users/elias/csharp/traducteurYODA/bin/Debug/net10.0/traducteurYODA.deps.json
+/Users/elias/csharp/traducteurYODA/bin/Debug/net10.0/traducteurYODA.runtimeconfig.json
+/Users/elias/csharp/traducteurYODA/bin/Debug/net10.0/traducteurYODA.dll
+/Users/elias/csharp/traducteurYODA/bin/Debug/net10.0/traducteurYODA.pdb
+/Users/elias/csharp/traducteurYODA/obj/Debug/net10.0/traducteurYODA.GeneratedMSBuildEditorConfig.editorconfig
+/Users/elias/csharp/traducteurYODA/obj/Debug/net10.0/traducteurYODA.AssemblyInfoInputs.cache
+/Users/elias/csharp/traducteurYODA/obj/Debug/net10.0/traducteurYODA.AssemblyInfo.cs
+/Users/elias/csharp/traducteurYODA/obj/Debug/net10.0/traducteurYODA.csproj.CoreCompileInputs.cache
+/Users/elias/csharp/traducteurYODA/obj/Debug/net10.0/traducteurYODA.dll
+/Users/elias/csharp/traducteurYODA/obj/Debug/net10.0/refint/traducteurYODA.dll
+/Users/elias/csharp/traducteurYODA/obj/Debug/net10.0/traducteurYODA.pdb
+/Users/elias/csharp/traducteurYODA/obj/Debug/net10.0/traducteurYODA.genruntimeconfig.cache
+/Users/elias/csharp/traducteurYODA/obj/Debug/net10.0/ref/traducteurYODA.dll
